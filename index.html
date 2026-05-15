@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de desenvolvedor(a) full-stack — projetos, habilidades e contato.">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com https://unpkg.com; upgrade-insecure-requests">
+
+    <title>Davi William Santos Ribeiro | Desenvolvedor Fullstack</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fontes do design system (Asap, Inconsolata e Maven Pro - todas do Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:wght@400;500;700&family=Inconsolata:wght@400;500&family=Maven+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons (mesma biblioteca indicada no Figma) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css">
+</head>
+
+<body>
+
+    <!-- ====================================================== -->
+    <!-- 1) APRESENTAÇÃO (HERO)                                  -->
+    <!-- ====================================================== -->
+    <header class="hero" id="inicio">
+
+        <!-- Linhas coloridas decorativas atrás do conteúdo -->
+        <div class="hero__bg" aria-hidden="true"></div>
+
+        <div class="container hero__conteudo">
+
+            <!-- Foto circular com borda gradiente + badge </> -->
+            <div class="avatar">
+                <img
+                    src="assets/AvatarPhoto.jpg"
+                    alt="Foto de Davi William"
+                    class="avatar__foto"
+                >
+                <span class="avatar__badge" aria-hidden="true">
+                    <i class="ph ph-code"></i>
+                </span>
+            </div>
+
+            <p class="hero__saudacao">
+                Hello World! Meu nome é <span class="hero__nome">Davi William</span> e sou
+            </p>
+
+            <h1 class="hero__cargo">Desenvolvedor Fullstack</h1>
+
+            <p class="hero__bio">
+                Transformo necessidades em aplicações reais, evolventes e funcionais.
+                Desenvolvo sistemas através da minha paixão pela tecnologia,
+                contribuindo com soluções inovadoras e eficazes para desafios complexos.
+            </p>
+
+            <!-- Tags de tecnologias com ícones SVG oficiais -->
+            <ul class="tags" aria-label="Tecnologias">
+                <li class="tag">
+                    <img src="assets/GitHub.svg" alt="" aria-hidden="true">
+                    GitHub
+                </li>
+                <li class="tag">
+                    <img src="assets/HTML.svg" alt="" aria-hidden="true">
+                    HTML
+                </li>
+                <li class="tag">
+                    <img src="assets/CSS.svg" alt="" aria-hidden="true">
+                    CSS
+                </li>
+                <li class="tag">
+                    <img src="assets/JavaScript.svg" alt="" aria-hidden="true">
+                    Javascript
+                </li>
+                <li class="tag">
+                    <img src="assets/React.svg" alt="" aria-hidden="true">
+                    React
+                </li>
+                <li class="tag">
+                    <img src="assets/Node.js.svg" alt="" aria-hidden="true">
+                    Node.js
+                </li>
+            </ul>
+
+            <!-- Setinha indicando que tem mais conteúdo pra baixo -->
+            <a href="#projetos" class="hero__scroll" aria-label="Ir para a próxima seção">
+                <i class="ph ph-caret-double-down"></i>
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ====================================================== -->
+        <!-- 2) PROJETOS                                             -->
+        <!-- ====================================================== -->
+        <section class="projetos" id="projetos">
+            <div class="container">
+
+                <div class="cabecalho">
+                    <span class="cabecalho__etiqueta">Meu trabalho</span>
+                    <h2 class="cabecalho__titulo">Veja os projetos em destaque</h2>
+                </div>
+
+                <div class="projetos__grid">
+
+                    <article class="projeto-card">
+                        <img
+                            src="assets/Thumbnail_Project-01.png"
+                            alt="Captura do projeto Travelgram"
+                            class="projeto-card__imagem"
+                        >
+                        <div class="projeto-card__info">
+                            <h3 class="projeto-card__titulo">Travelgram</h3>
+                            <p class="projeto-card__descricao">
+                                Rede social onde as pessoas mostram os registros
+                                de suas viagens pelo mundo
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <img
+                            src="assets/Thumbnail_Project-02.png"
+                            alt="Captura do projeto Tech News"
+                            class="projeto-card__imagem"
+                        >
+                        <div class="projeto-card__info">
+                            <h3 class="projeto-card__titulo">Tech News</h3>
+                            <p class="projeto-card__descricao">
+                                Homepage de um portal de notícias sobre a
+                                área de tecnologia
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <img
+                            src="assets/Thumbnail_Project-03.png"
+                            alt="Captura do projeto Página de receita"
+                            class="projeto-card__imagem"
+                        >
+                        <div class="projeto-card__info">
+                            <h3 class="projeto-card__titulo">Página de receita</h3>
+                            <p class="projeto-card__descricao">
+                                Página com o passo a passo de uma receita
+                                para cupcakes
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <img
+                            src="assets/Thumbnail_Project-04.png"
+                            alt="Captura do projeto Zingen"
+                            class="projeto-card__imagem"
+                        >
+                        <div class="projeto-card__info">
+                            <h3 class="projeto-card__titulo">Zingen</h3>
+                            <p class="projeto-card__descricao">
+                                Landing Page completa e responsiva de um
+                                aplicativo de Karaokê
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <img
+                            src="assets/Thumbnail_Project-05.png"
+                            alt="Captura do projeto Refund"
+                            class="projeto-card__imagem"
+                        >
+                        <div class="projeto-card__info">
+                            <h3 class="projeto-card__titulo">Refund</h3>
+                            <p class="projeto-card__descricao">
+                                Um sistema para pedido e acompanhamento
+                                de reembolso
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <img
+                            src="assets/Thumbnail_Project-06.png"
+                            alt="Captura do projeto Página de turismo"
+                            class="projeto-card__imagem"
+                        >
+                        <div class="projeto-card__info">
+                            <h3 class="projeto-card__titulo">Página de turismo</h3>
+                            <p class="projeto-card__descricao">
+                                Página com as principais informações para
+                                quem quer viajar para Busan
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 3) SERVIÇOS                                             -->
+        <!-- ====================================================== -->
+        <section class="servicos" id="servicos">
+            <div class="container">
+
+                <div class="cabecalho">
+                    <span class="cabecalho__etiqueta">Meus serviços</span>
+                    <h2 class="cabecalho__titulo">Como posso ajudar o seu negócio</h2>
+                </div>
+
+                <div class="servicos__grid">
+
+                    <article class="servico-card">
+                        <i class="ph ph-devices servico-card__icone servico-card__icone--roxo"></i>
+                        <h3 class="servico-card__titulo">Websites e Aplicativos</h3>
+                        <p class="servico-card__descricao">
+                            Desenvolvimento de interfaces
+                        </p>
+                    </article>
+
+                    <article class="servico-card">
+                        <i class="ph ph-database servico-card__icone servico-card__icone--amarelo"></i>
+                        <h3 class="servico-card__titulo">API e banco de dados</h3>
+                        <p class="servico-card__descricao">
+                            Criação de serviços do sistema
+                        </p>
+                    </article>
+
+                    <article class="servico-card">
+                        <i class="ph ph-infinity servico-card__icone servico-card__icone--verde"></i>
+                        <h3 class="servico-card__titulo">Sistemas</h3>
+                        <p class="servico-card__descricao">
+                            Aplicação de Gestão e SaaS
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================== -->
+        <!-- 4) CONTATO                                              -->
+        <!-- ====================================================== -->
+        <section class="contato" id="contato">
+
+            <!-- Linhas coloridas decorativas (Background_Contacts) -->
+            <div class="contato__bg" aria-hidden="true"></div>
+
+            <div class="container contato__conteudo">
+
+                <div class="cabecalho">
+                    <span class="cabecalho__etiqueta cabecalho__etiqueta--roxa">Contato</span>
+                    <h2 class="cabecalho__titulo">Gostou do meu trabalho?</h2>
+                    <p class="cabecalho__descricao">
+                        Entre em contato ou acompanhe as minhas redes sociais!
+                    </p>
+                </div>
+
+                <div class="contato__lista">
+
+                    <a href="https://www.linkedin.com/in/odaviwilliam/" target="_blank" rel="noopener noreferrer" class="social-btn">
+                        <i class="ph ph-linkedin-logo social-btn__icone"></i>
+                        <span class="social-btn__texto">Linkedin</span>
+                        <i class="ph-bold ph-arrow-up-right social-btn__seta"></i>
+                    </a>
+
+                    <a href="https://instagram.com/udaviwilliam" target="_blank" rel="noopener noreferrer" class="social-btn">
+                        <i class="ph ph-instagram-logo social-btn__icone"></i>
+                        <span class="social-btn__texto">Instagram</span>
+                        <i class="ph-bold ph-arrow-up-right social-btn__seta"></i>
+                    </a>
+
+                    <a href="https://github.com/uDaviWilliam" target="_blank" rel="noopener noreferrer" class="social-btn">
+                        <i class="ph ph-github-logo social-btn__icone"></i>
+                        <span class="social-btn__texto">GitHub</span>
+                        <i class="ph-bold ph-arrow-up-right social-btn__seta"></i>
+                    </a>
+
+                    <a href="mailto:daviwilliam.santos.ribeiro@gmail.com" class="social-btn">
+                        <i class="ph ph-envelope-simple social-btn__icone"></i>
+                        <span class="social-btn__texto">E-mail</span>
+                        <i class="ph-bold ph-arrow-up-right social-btn__seta"></i>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>
+                Desenvolvido por <strong>Davi William Santos Ribeiro</strong> &middot;
+                Desafio Rocketseat 2026
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
