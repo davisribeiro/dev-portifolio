@@ -62,6 +62,8 @@ dev-portifolio/
 ├── index.html
 ├── styles.css
 ├── README.md
+├── CHANGELOG.md
+├── LICENSE
 ├── VERSION
 ├── RELEASE_NOTES.md
 └── assets/
@@ -116,6 +118,13 @@ Como o projeto é estático, a publicação consiste em hospedar os arquivos (ou
 
 ---
 
+## 🤝 Contribuição
+
+- Abra uma issue descrevendo a melhoria/correção.
+- Crie um branch a partir de `main`, faça as alterações e envie um pull request com um resumo do que foi feito.
+
+---
+
 ## ✏️ Como personalizar
 
 Tudo está marcado com comentários no HTML/CSS. Veja o que trocar:
@@ -153,6 +162,13 @@ Tudo está marcado com comentários no HTML/CSS. Veja o que trocar:
 - [Template no Figma Community](https://www.figma.com/community/file/1387080701963671866)
 - [Documentação MDN — CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 - [Phosphor Icons](https://phosphoricons.com/)
+
+---
+
+## 👤 Créditos
+
+- Desenvolvimento: **Davi William Santos Ribeiro**
+- Layout/Referência: Desafio Rocketseat + template *Portfolio Dev* (Figma Community)
 
 ---
 
