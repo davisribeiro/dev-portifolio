@@ -1,50 +1,34 @@
-/* ==========================================================================
-   PORTFÓLIO DEV — Desafio Rocketseat
-   Implementação fiel ao Figma do Portfolio Dev (Community)
-   ========================================================================== */
 
-
-/* ==========================================================================
-   1. VARIÁVEIS (DESIGN TOKENS)
-   --------------------------------------------------------------------------
-   Todas as cores e fontes do style guide do Figma ficam aqui.
-   Mudar uma cor aqui muda em TODO o site. Bem prático.
-   ========================================================================== */
 
 :root {
-    /* === CORES PRINCIPAIS (do style guide do Figma) === */
-    --red:    #E3646E;   /* Etiquetas das seções */
-    --purple: #BB72E9;   /* Etiqueta "Contato" */
-    --blue:   #3996DB;   /* Seta dos botões sociais */
-    --green:  #82BC4F;   /* Badge </> do avatar */
-    --yellow: #EABD5F;   /* Ícone API */
+    --red:    #E3646E;   
+    --purple: #BB72E9;   
+    --blue:   #3996DB;   
+    --green:  #82BC4F;  
+    --yellow: #EABD5F;  
 
-    /* === ESCALA DE CINZAS (gray-100 → gray-600) === */
+    
     --gray-100: #E2E4E9;
     --gray-200: #C0C4CE;
-    --gray-300: #878EA1;   /* Texto secundário */
-    --gray-400: #292C34;   /* Bordas e tags */
-    --gray-500: #16181D;   /* Fundo dos cards */
-    --gray-600: #0D0E11;   /* Fundo da página */
+    --gray-300: #878EA1;  
+    --gray-400: #292C34;  
+    --gray-500: #16181D;  
+    --gray-600: #0D0E11;  
 
-    /* === FONTES ===
-       Asap → títulos (bold)
-       Inconsolata → etiquetas e textos tipo "código"
-       Maven Pro → corpo do texto
-    */
+    
     --fonte-titulo: 'Asap', system-ui, sans-serif;
     --fonte-mono:   'Inconsolata', monospace;
     --fonte-texto:  'Maven Pro', system-ui, sans-serif;
 
-    /* === ESPAÇAMENTOS (base 8px) === */
-    --espaco-xs:  0.5rem;     /*  8px */
-    --espaco-sm:  1rem;       /* 16px */
-    --espaco-md:  1.5rem;     /* 24px */
-    --espaco-lg:  2.5rem;     /* 40px */
-    --espaco-xl:  4rem;       /* 64px */
-    --espaco-2xl: 6rem;       /* 96px */
+   
+    --espaco-xs:  0.5rem;    
+    --espaco-sm:  1rem;      
+    --espaco-md:  1.5rem;     
+    --espaco-lg:  2.5rem;     
+    --espaco-xl:  4rem;       
+    --espaco-2xl: 6rem;       
 
-    /* === BORDAS E DIVERSOS === */
+    
     --raio-sm: 0.5rem;
     --raio-md: 0.75rem;
     --raio-lg: 1rem;
@@ -55,11 +39,7 @@
 }
 
 
-/* ==========================================================================
-   2. RESET BÁSICO
-   --------------------------------------------------------------------------
-   Zera os estilos padrão do navegador pra começar tudo do zero.
-   ========================================================================== */
+
 
 * {
     margin: 0;
@@ -68,7 +48,7 @@
 }
 
 html {
-    scroll-behavior: smooth; /* rolagem suave ao clicar em #links */
+    scroll-behavior: smooth; 
 }
 
 body {
@@ -77,7 +57,7 @@ body {
     color: var(--gray-100);
     line-height: 1.4;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden; /* evita scroll horizontal por causa dos backgrounds */
+    overflow-x: hidden; 
 }
 
 img {
@@ -95,18 +75,16 @@ a {
 }
 
 
-/* ==========================================================================
-   3. UTILITÁRIOS
-   ========================================================================== */
+
 
 .container {
     width: 100%;
     max-width: var(--largura-max);
-    margin-inline: auto;             /* centraliza horizontalmente */
-    padding-inline: var(--espaco-sm); /* respiro nas laterais */
+    margin-inline: auto;             
+    padding-inline: var(--espaco-sm); 
 }
 
-/* Cabeçalho padrão das seções (etiqueta vermelha + título) */
+
 .cabecalho {
     text-align: center;
     margin-bottom: var(--espaco-xl);
@@ -114,19 +92,19 @@ a {
 
 .cabecalho__etiqueta {
     display: block;
-    font-family: var(--fonte-mono);  /* Inconsolata */
-    font-size: 1.25rem;              /* 20px - subtitle do style guide */
+    font-family: var(--fonte-mono);  
+    font-size: 1.25rem;              
     color: var(--red);
     margin-bottom: var(--espaco-xs);
 }
 
 .cabecalho__etiqueta--roxa {
-    color: var(--purple); /* Usado só na seção de Contato */
+    color: var(--purple); 
 }
 
 .cabecalho__titulo {
-    font-family: var(--fonte-titulo); /* Asap */
-    font-size: 1.5rem;                /* 24px - title md */
+    font-family: var(--fonte-titulo); 
+    font-size: 1.5rem;                
     font-weight: 700;
     line-height: 1.2;
     color: var(--gray-100);
@@ -139,11 +117,6 @@ a {
 }
 
 
-/* ==========================================================================
-   4. SEÇÃO HERO (APRESENTAÇÃO)
-   --------------------------------------------------------------------------
-   Layout: tudo centralizado verticalmente, com linhas coloridas no fundo.
-   ========================================================================== */
 
 .hero {
     position: relative;
@@ -154,16 +127,16 @@ a {
     overflow: hidden;
 }
 
-/* Linhas coloridas decorativas (Background_Intro.png) */
+
 .hero__bg {
     position: absolute;
-    inset: 0;                              /* cobre toda a hero */
+    inset: 0;                              
     background-image: url('assets/Background_Intro.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 0.6;                          /* sutil, pra não atrapalhar o texto */
-    pointer-events: none;                  /* não interfere em cliques */
+    opacity: 0.6;                         
+    pointer-events: none;                 
     z-index: 0;
 }
 
@@ -178,19 +151,13 @@ a {
 }
 
 
-/* ==========================================================================
-   5. AVATAR (FOTO COM BORDA GRADIENTE + BADGE)
-   --------------------------------------------------------------------------
-   Truque legal: usamos um background gradiente atrás de uma imagem
-   com padding pra criar o efeito de "anel colorido" em volta dela.
-   ========================================================================== */
 
 .avatar {
     position: relative;
     width: 120px;
     height: 120px;
     border-radius: var(--raio-full);
-    /* O gradiente vira a "moldura" colorida da foto */
+    
     background: linear-gradient(135deg, var(--red), var(--purple), var(--blue));
     padding: 3px;
     margin-bottom: var(--espaco-sm);
@@ -201,10 +168,10 @@ a {
     height: 100%;
     border-radius: var(--raio-full);
     object-fit: cover;
-    border: 3px solid var(--gray-600); /* gap entre foto e gradiente */
+    border: 3px solid var(--gray-600); 
 }
 
-/* Badge verde com </> no canto inferior direito */
+
 .avatar__badge {
     position: absolute;
     bottom: -2px;
@@ -225,12 +192,10 @@ a {
 }
 
 
-/* ==========================================================================
-   6. TEXTOS DO HERO
-   ========================================================================== */
+
 
 .hero__saudacao {
-    font-family: var(--fonte-mono);   /* Inconsolata */
+    font-family: var(--fonte-mono);   
     font-size: 1rem;
     color: var(--gray-100);
 }
@@ -240,10 +205,9 @@ a {
 }
 
 .hero__cargo {
-    font-family: var(--fonte-titulo); /* Asap Bold */
+    font-family: var(--fonte-titulo);
     font-weight: 700;
-    /* clamp = font-size responsivo automaticamente:
-       min 2rem, ideal 8vw (8% da largura da tela), max 3.5rem */
+    
     font-size: clamp(2rem, 8vw, 3.5rem);
     line-height: 1.2;
     color: var(--gray-100);
@@ -257,9 +221,6 @@ a {
 }
 
 
-/* ==========================================================================
-   7. TAGS DE TECNOLOGIAS
-   ========================================================================== */
 
 .tags {
     display: flex;
@@ -294,16 +255,13 @@ a {
 }
 
 
-/* ==========================================================================
-   8. SETA "ROLE PARA BAIXO"
-   ========================================================================== */
 
 .hero__scroll {
     margin-top: var(--espaco-lg);
     font-size: 2rem;
     color: var(--gray-300);
     transition: var(--transicao);
-    animation: pular 2s ease-in-out infinite; /* pula sutilmente */
+    animation: pular 2s ease-in-out infinite; 
 }
 
 .hero__scroll:hover {
@@ -316,17 +274,13 @@ a {
 }
 
 
-/* ==========================================================================
-   9. SEÇÃO PROJETOS
-   ========================================================================== */
-
 .projetos {
     padding-block: var(--espaco-2xl) var(--espaco-xl);
 }
 
 .projetos__grid {
     display: grid;
-    grid-template-columns: 1fr; /* 1 coluna no mobile */
+    grid-template-columns: 1fr; 
     gap: var(--espaco-md);
 }
 
@@ -348,7 +302,7 @@ a {
 
 .projeto-card__imagem {
     width: 100%;
-    aspect-ratio: 556 / 284; /* mesma proporção do PNG original */
+    aspect-ratio: 556 / 284; 
     object-fit: cover;
 }
 
@@ -361,21 +315,19 @@ a {
 
 .projeto-card__titulo {
     font-family: var(--fonte-titulo);
-    font-size: 1.125rem;          /* ~18px, entre title sm e title md */
+    font-size: 1.125rem;          
     font-weight: 700;
     color: var(--gray-100);
 }
 
 .projeto-card__descricao {
-    font-size: 0.875rem;          /* 14px - text sm */
+    font-size: 0.875rem;          
     color: var(--gray-300);
     line-height: 1.5;
 }
 
 
-/* ==========================================================================
-   10. SEÇÃO SERVIÇOS
-   ========================================================================== */
+
 
 .servicos {
     padding-block: var(--espaco-xl);
@@ -408,7 +360,7 @@ a {
     margin-bottom: var(--espaco-sm);
 }
 
-/* Cores específicas de cada ícone */
+
 .servico-card__icone--roxo    { color: var(--purple); }
 .servico-card__icone--amarelo { color: var(--yellow); }
 .servico-card__icone--verde   { color: var(--green); }
@@ -426,9 +378,6 @@ a {
 }
 
 
-/* ==========================================================================
-   11. SEÇÃO CONTATO
-   ========================================================================== */
 
 .contato {
     position: relative;
@@ -436,7 +385,7 @@ a {
     overflow: hidden;
 }
 
-/* Linhas decorativas do fundo (Background_Contacts.png) */
+
 .contato__bg {
     position: absolute;
     inset: 0;
@@ -459,10 +408,10 @@ a {
     flex-direction: column;
     gap: var(--espaco-sm);
     max-width: 480px;
-    margin-inline: auto; /* centraliza a coluna de botões */
+    margin-inline: auto; 
 }
 
-/* Botão social (LinkedIn, Instagram, GitHub, E-mail) */
+
 .social-btn {
     display: flex;
     align-items: center;
@@ -486,7 +435,7 @@ a {
 }
 
 .social-btn__texto {
-    flex: 1;                /* empurra a seta para o canto direito */
+    flex: 1;               
     font-family: var(--fonte-texto);
     font-size: 1rem;
     font-weight: 500;
@@ -499,13 +448,11 @@ a {
 }
 
 .social-btn:hover .social-btn__seta {
-    transform: translate(2px, -2px); /* a seta "saca pra fora" no hover */
+    transform: translate(2px, -2px); 
 }
 
 
-/* ==========================================================================
-   12. RODAPÉ
-   ========================================================================== */
+
 
 .rodape {
     padding-block: var(--espaco-md);
@@ -523,14 +470,9 @@ a {
 }
 
 
-/* ==========================================================================
-   13. RESPONSIVIDADE
-   --------------------------------------------------------------------------
-   Estilo mobile-first: tudo acima é pro celular.
-   Aqui adicionamos ajustes pra telas maiores.
-   ========================================================================== */
 
-/* === Tablet (a partir de 640px) === */
+
+
 @media (min-width: 640px) {
     .container {
         padding-inline: var(--espaco-md);
@@ -545,18 +487,18 @@ a {
         font-size: 2rem;
     }
 
-    /* Projetos em 2 colunas */
+    
     .projetos__grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Serviços em 3 colunas */
+   
     .servicos__grid {
         grid-template-columns: repeat(3, 1fr);
     }
 }
 
-/* === Desktop (a partir de 960px) === */
+
 @media (min-width: 960px) {
     .hero__bio {
         font-size: 1.0625rem;
@@ -566,25 +508,23 @@ a {
         font-size: 2.25rem;
     }
 
-    /* Projetos em 3 colunas */
+    
     .projetos__grid {
         grid-template-columns: repeat(3, 1fr);
     }
 }
 
 
-/* ==========================================================================
-   14. ACESSIBILIDADE E POLIMENTO
-   ========================================================================== */
 
-/* Foco visível quando navega por Tab no teclado */
+
+
 a:focus-visible,
 .tag:focus-visible {
     outline: 2px solid var(--blue);
     outline-offset: 3px;
 }
 
-/* Respeita quem prefere menos animação */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
